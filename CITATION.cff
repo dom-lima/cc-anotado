@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Se usar esta obra, cite-a conforme os metadados abaixo."
+title: "Código Civil anotado"
+authors:
+  - family-names: "Souza Lima Júnior"
+    given-names: "Domingos José de"
+license: CC-BY-4.0
+url: "https://github.com/dom-lima/cc-anotado"
+abstract: "Código Civil (Lei nº 10.406/2002) completo (arts. 1º a 2.046), anotado artigo por artigo com jurisprudência do STF e do STJ e atos do CNJ. Edição em vade-mécum (CC BY 4.0)."
